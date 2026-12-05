@@ -1,0 +1,16 @@
+name: hgnn
+channels:
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/pytorch/
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch==1.13.1
+  - torchvision==0.14.1
+  - torchaudio==0.13.1
+  - pytorch-cuda=11.7
+  - mkl=2021.4.0
+  - intel-openmp=2021.4.0
+  - statsmodels=0.14.5
+prefix: /root/autodl-tmp/conda_envs/hgnn
